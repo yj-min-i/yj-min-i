@@ -13,11 +13,13 @@ I'm a student at Hanyang University ERICA, interested in artificial intelligence
 
 ## Selected Projects
 
-| Project | Description |
-| :--- | :--- |
-| [Naengteol](https://github.com/team13-naengteol/naengteol-app) | Ingredient-based recipe recommendation app |
-| [Fatelia](https://github.com/yj-min-i/fatelia) | Integrated fortune analysis service |
-| [LifeQuest](https://github.com/yj-min-i/life-quest) | Gamified daily life management web app |
+| Project | Description | Type |
+| :--- | :--- | :--- |
+| [Naengteol](https://github.com/team13-naengteol/naengteol-app) | Ingredient-based recipe recommendation app | Team |
+| [Fatelia](https://github.com/yj-min-i/fatelia) | Integrated astrology and self-discovery platform | Personal |
+| [LifeQuest](https://github.com/yj-min-i/life-quest) | Gamified daily life management web app | Personal |
+| Hilite · [Library](https://github.com/11-ERICA/team11-project) / [CLI](https://github.com/11-ERICA/11-applications) | Document enhancement and automated study sheet generation | Team |
+| [Ounwan](https://github.com/yj-min-i/ounwan) | Gamified fitness and workout management web app | Personal |
 
 ## Languages & Tools
 
