@@ -1,4 +1,4 @@
-# Hi, I'm Jeongmin Yun (윤정민) 👋
+# Hi, I'm Jeongmin Yun 👋
 
 **AI Student | Product Planning & Development**
 
